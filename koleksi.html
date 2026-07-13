@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Koleksi - Pustaka Ilmu</title>
+
+<style>
+
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f5ede2; 
+        color: #3e2723; 
+		
+		background-image: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), 
+		url('perpus.jpg');
+		background-size: cover;
+		background-position: center;
+		background-attachment: fixed; 
+		color: #ffffff; 
+	
+
+		/* Jika Anda ingin area kontennya saja yang memiliki background transparan gelap */
+		.container-konten {
+		background-color: rgba(0, 0, 0, 0.6); /* Warna hitam dengan transparansi 60% */
+		padding: 20px;
+		border-radius: 8px;
+    }
+
+    header {
+        background: #5d4037; 
+        color: white;
+        text-align: center;
+        padding: 30px;
+    }
+
+    .menu {
+        background: #3e2723; 
+        text-align: center;
+        padding: 15px;
+    }
+
+    .menu a {
+        color: #d7ccc8; 
+        text-decoration: none;
+        padding: 15px 25px;
+        font-weight: bold;
+    }
+
+    .menu a:hover {
+        background: #8d6e63; 
+        color: white;
+    }
+
+    .container {
+    width: 90%;
+    margin: auto;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.75); 
+    color: #ffffff;                  
+    border-radius: 8px;              
+}
+
+    h2 {
+        text-align: center;
+        color: #5d4037; 
+    }
+
+    .gallery {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .gallery img {
+        width: 300px;
+        height: 200px;
+        border-radius: 10px;
+        border: 3px solid #fffaf4; 
+        box-shadow: 0 4px 10px rgba(93, 64, 55, 0.15); 
+        transition: 0.3s; 
+    }
+
+    .gallery img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 8px 16px rgba(93, 64, 55, 0.3);
+    }
+
+    footer {
+        background: #3e2723; 
+        color: #d7ccc8;
+        text-align: center;
+        padding: 15px;
+        margin-top: 30px;
+    }
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Pustaka Ilmu</h1>
+
+<p>Portal Bacaan Digital Terlengkap</p>
+
+</header>
+
+<div class="menu">
+
+<a href="index.html">Beranda</a>
+
+<a href="profil.html">Profil</a>
+
+<a href="koleksi.html">Koleksi</a>
+
+<a href="kontak.html">Kontak</a>
+
+</div>
+
+<div class="container">
+
+        <h2>Koleksi Buku Pustaka Ilmu</h2>
+        <p style="text-align: center; color: #666; margin-bottom: 30px;">
+            Silakan pilih dan klik sampul buku di bawah ini untuk mulai membaca secara online.
+        </p>
+
+        <div class="gallery">
+            
+            <a href="baca-matematika.html" target="_blank">
+                <img src="buku1.jpeg" alt="Buku Pelajaran Matematika Diskrit">
+            </a>
+
+            <a href="baca-sejarah-indo.html" target="_blank">
+                <img src="buku2.jpeg" alt="Buku Sejarah Kemerdekaan Indonesia">
+            </a>
+
+            <a href="baca-novel-laskar.html" target="_blank">
+                <img src="buku3.jpg" alt="Belajar Pemrogramman Web untuk Pemula">
+            </a>
+
+            <a href="baca-novel-menara.html" target="_blank">
+                <img src="buku4.jpeg" alt="Novel Negeri 5 Menara">
+            </a>
+
+        </div>
+
+
+</div>
+
+<footer>
+
+Copyright © 2026 PerPustakaIlmu
+
+</footer>
+
+</body>
+
+</html>
